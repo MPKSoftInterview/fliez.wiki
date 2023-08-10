@@ -1,1 +1,1 @@
-* [Radar-IQ](Radar-IQ)
+* [Radar-IQ](RadarIQ)
